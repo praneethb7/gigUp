@@ -18,8 +18,7 @@ export default function WorkerHome() {
 
   // ✅ FIXED: Properly initialize GoogleGenerativeAI
   const apiKey =
-    import.meta.env.VITE_GEMINI_API_KEY ||
-    "AIzaSyCimq7Mcl27O8Z96O8gqiPz-qRbw55H7N4";
+    import.meta.env.VITE_GEMINI_API_KEY;
   const genAI = apiKey ? new GoogleGenerativeAI(apiKey) : null;
 
   const [formData, setFormData] = useState({
